@@ -13,7 +13,16 @@
 #drop{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;background:var(--bg);padding:24px}#drop.hide{display:none}#zone{max-width:720px;padding:50px 58px;border:2px dashed #b8c2cc;border-radius:18px;background:#fff;text-align:center;box-shadow:var(--shadow);cursor:pointer}#zone.on{border-color:var(--pri);background:#edf6ff}#zone h1{margin:0 0 12px;font-size:25px}#zone p{line-height:1.75;color:var(--dim)}#err{color:var(--danger);white-space:pre-wrap}.hideSide #side{display:none}
 @media(max-width:850px){#side{position:fixed;z-index:15;left:0;box-shadow:var(--shadow)}.hideSide #side{display:none}#msg{width:100%;margin-left:0}.g{border:0}}
 @media print{@page{margin:0}html,body,#out{margin:0;padding:0;background:#fff;overflow:visible}#ctl,#side,#drop,.pageTitle,.pageBreak,.bandOverlay{display:none!important}#layout{display:block}.pageWrap{margin:0;max-width:none;break-after:page}.pageWrap:last-child{break-after:auto}.page{box-shadow:none;transform:none!important}.page canvas{width:100%!important;height:100%!important}}
-</style></head><body>
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GHGBM401HN"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-GHGBM401HN');
+</script>
+</head><body>
 <div id="ctl">
  <span class="g"><input id="file" type="file" accept="application/pdf,.json"><button id="open">開啟 PDF</button><button id="save">儲存工作檔</button></span>
  <span class="g"><button id="undo">↩ 復原</button><button id="redo">↪ 重做</button></span>
